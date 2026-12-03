@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official Download & SmartScreen Guide
+    url: https://dearmurmur.com/download
+    about: Download the latest Windows installer, check VirusTotal & SHA-256, or view SmartScreen / Edge steps.
+  - name: Support & License Help (Email)
+    url: mailto:support@dearmurmur.com
+    about: Contact support privately for purchase, activation, or device binding questions.

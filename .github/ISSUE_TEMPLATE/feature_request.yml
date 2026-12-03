@@ -1,0 +1,23 @@
+name: Feature or Workflow Idea
+description: Share an idea or point of friction in your daily workflow with Murmur
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Murmur aims to stay quiet and low-friction. Hearing about the exact moment you hit friction helps a lot more than a broad feature list.
+  - type: textarea
+    id: moment
+    attributes:
+      label: What moment or friction did you run into?
+      description: Describe what you were doing when something felt awkward or missing.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would help?
+      description: Share your idea if you have one in mind.
+    validations:
+      required: false
