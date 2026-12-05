@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="assets/murmur-icon.png" width="76" alt="Murmur icon" />
-  <h1>Murmur for Windows</h1>
+  <img src="assets/murmur-icon.png" width="76" alt="Dear Murmur icon" />
+  <h1>Dear Murmur for Windows</h1>
   <p>A quiet always-on-top ADHD focus companion and thought catcher for Windows.</p>
   <p>
     <a href="https://dearmurmur.com/">Website</a> &middot;
@@ -12,9 +12,9 @@
   </p>
 </div>
 
-## What is Murmur?
+## What is Dear Murmur?
 
-Murmur is a local-first Windows desktop app built for ADHD and neurodivergent users, and anyone who drifts off easily while working on Windows. (On software directories, it is also listed as **Murmur Thoughts**.)
+Dear Murmur is a local-first Windows desktop app built for ADHD and neurodivergent users, and anyone who drifts off easily while working on Windows.
 
 At its core, it is a small always-on-top window that floats above whatever you are working on, holding what you want to focus on right now or do next.
 
@@ -85,4 +85,4 @@ The indie installer is not commercially code-signed yet, so Windows or Microsoft
 
 ---
 
-*Murmur is closed-source desktop software. This repository is the official public home for Windows releases, SHA-256 verification, and user feedback.*
+*Dear Murmur is closed-source desktop software. This repository is the official public home for Windows releases, SHA-256 verification, and user feedback.*
